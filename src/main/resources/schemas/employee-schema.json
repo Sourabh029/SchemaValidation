@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Employee",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 10
+    },
+    "age": {
+      "type": "integer",
+      "minimum": 18,
+      "maximum": 100
+    },
+    "emailId": {
+      "type": "string",
+      "format": "email"
+    },
+    "active": {
+      "type": "boolean"
+    }
+  },
+  "required": ["name", "age", "active","emailId"]
+}
